@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sanctified Church — Virtual Sanctuary</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <h1>Sanctified Church</h1>
+    <p class="tag">A virtual sanctuary — Worship • Prayer • Hope</p>
+  </div>
+  <nav class="top-nav">
+    <a href="#welcome">Home</a>
+    <a href="#media">Media</a>
+    <a href="#prayer">Prayer</a>
+    <a href="mailto:sanctifiedchurch7@gmail.com">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="welcome" class="hero">
+    <div class="sanctuary-overlay"></div>
+    <div class="hero-inner">
+      <h2>Welcome to the Virtual Sanctuary</h2>
+      <p>Find rest, worship, and prayer. You're welcome here.</p>
+      <div class="controls">
+        <button id="bellsBtn" class="btn">Play Bells</button>
+        <button id="choirBtn" class="btn">Toggle Ambient Choir</button>
+      </div>
+    </div>
+    <div class="candles" aria-hidden="true">
+      <div class="candle c1"></div>
+      <div class="candle c2"></div>
+      <div class="candle c3"></div>
+    </div>
+    <canvas id="pastorCanvas" class="pastor-canvas" aria-hidden="true"></canvas>
+  </section>
+
+  <section id="media" class="media-section">
+    <h3>Watch & Listen</h3>
+    <div class="media-grid">
+      <div class="embed-card">
+        <h4>Rumble (replace with your channel/video)</h4>
+        <!-- Replace the src below with your Rumble embed URL or video iframe -->
+        <div class="embed-placeholder">Replace with your Rumble embed iframe or channel link.</div>
+        <a class="link-btn" href="https://rumble.com" target="_blank" rel="noopener">Open Rumble</a>
+      </div>
+      <div class="embed-card">
+        <h4>Facebook (replace with your Page plugin)</h4>
+        <!-- Replace with Facebook Page plugin or video embed code -->
+        <div class="embed-placeholder">Replace with your Facebook Page embed code.</div>
+        <a class="link-btn" href="https://facebook.com" target="_blank" rel="noopener">Open Facebook</a>
+      </div>
+      <div class="embed-card">
+        <h4>Sermons Archive</h4>
+        <p>Upload sermon MP3s to <code>/media/sermons</code> and add entries here.</p>
+        <ul id="sermonList">
+          <li>No sermons yet — upload MP3s to /media/sermons</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="prayer" class="prayer-section">
+    <h3>Prayer Requests</h3>
+    <p>Send a short prayer request and we'll pray for you.</p>
+    <form id="prayerForm">
+      <label for="name">Name</label>
+      <input id="name" name="name" placeholder="Your name (optional)" />
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="your@email.com (optional)" />
+      <label for="request">Prayer Request</label>
+      <textarea id="request" name="request" rows="4" placeholder="Write your request here..."></textarea>
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Send Prayer (mailto)</button>
+      </div>
+      <p class="note">This form uses <code>mailto:</code> so it will open your email app. For a full web form, connect to a form service (Formspree, Netlify Forms, etc.).</p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>Contact: <a href="mailto:sanctifiedchurch7@gmail.com">sanctifiedchurch7@gmail.com</a></p>
+    <p>© 2025 Sanctified Church — All Glory to God</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
